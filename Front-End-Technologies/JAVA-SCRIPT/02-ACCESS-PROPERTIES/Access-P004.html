@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+
+    <h2>Counter Example using Getters and Setters</h2>
+
+    <p>
+        In this example, I am using JavaScript getters and setters to control
+        a counter value in different ways like increment, decrement, reset, etc.
+    </p>
+
+    <p id="output"></p>
+
+    <script>
+        // Creating an object to manage the counter
+        const counter = { value: 0 };
+
+        // Getter to reset the counter
+        Object.defineProperty(counter, "reset", {
+            get: function () {
+                this.value = 0;
+            }
+        });
+
+        // Getter to increase value by 1
+        Object.defineProperty(counter, "increment", {
+            get: function () {
+                this.value++;
+            }
+        });
+
+        // Getter to decrease value by 1
+        Object.defineProperty(counter, "decrement", {
+            get: function () {
+                this.value--;
+            }
+        });
+
+        // Setter to increase by a specific amount
+        Object.defineProperty(counter, "add", {
+            set: function (num) {
+                this.value += num;
+            }
+        });
+
+        // Setter to decrease by a specific amount
+        Object.defineProperty(counter, "subtract", {
+            set: function (num) {
+                this.value -= num;
+            }
+        });
+
+        // Performing operations step by step
+        counter.reset;        // set to 0
+        counter.add = 100;    // +100
+        counter.subtract = 40; // -40
+        counter.increment;    // +1
+        counter.decrement;    // -1
+
+        // Displaying the final result
+        document.getElementById("output").innerHTML =
+            "Final Counter Value: " + counter.value;
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+
+    <h2>Accessing JSON Data using Dot Notation</h2>
+
+    <p>
+        In this example, I am converting a JSON string into a JavaScript object
+        and then accessing its values using dot notation.
+    </p>
+
+    <p id="output"></p>
+
+    <script>
+        // JSON data as a string
+        const jsonData = '{"product":"Smartphone", "brand":"Pixel", "available":true}';
+
+        // Converting JSON string into JavaScript object
+        const productDetails = JSON.parse(jsonData);
+
+        // Accessing object properties using dot notation
+        let result =
+            "Product: " + productDetails.product + "<br>" +
+            "Brand: " + productDetails.brand + "<br>" +
+            "Available: " + productDetails.available;
+
+        // Displaying the result on the webpage
+        document.getElementById("output").innerHTML = result;
+    </script>
+
+</body>
+
+</html>

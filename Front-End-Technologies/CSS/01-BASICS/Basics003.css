@@ -1,0 +1,8 @@
+div {
+    border-style: dashed;
+    /* defining 4 border styles */
+    border-width: 3px;
+    /* defining border size */
+    border-color:darkgoldenrod;
+    /* defining border colour */
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <script>
+        // Function to validate the form input
+        function validateForm() {
+            // Getting the username value from the form
+            let username = document.forms["userForm"]["username"].value;
+
+            // Checking if the input is empty
+            if (username === "") {
+                alert("Please enter your username before submitting the form.");
+                return false; // prevent form submission
+            }
+
+            return true; // allow form submission
+        }
+    </script>
+</head>
+
+<body>
+
+    <h2>Simple Form Validation Example</h2>
+
+    <p>
+        In this example, I am validating a form using JavaScript to make sure
+        the user enters a username before submitting.
+    </p>
+
+    <form name="userForm" action="#" onsubmit="return validateForm()" method="post">
+        <label>Username:</label>
+        <input type="text" name="username" placeholder="Enter your username" />
+
+        <br><br>
+
+        <input type="submit" value="Register" />
+    </form>
+
+</body>
+
+</html>

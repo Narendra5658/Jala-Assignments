@@ -1,0 +1,53 @@
+.animated-square {
+    /* these are the properties of the moving box in the web page */
+    background-color:darkcyan;
+    border-radius: 25px;
+    width: 200px;
+    height: 225px;
+    animation-name: slideRight;
+    /* we specify the type of animation and also its parameters */
+    animation-duration: 2s;
+    animation-iteration-count: 3;
+    animation-delay: 1s;
+}
+
+@keyframes slideRight {
+    0% {
+        transform: translateX(0);
+    }
+
+    100% {
+        transform: translateX(200px);
+    }
+}
+
+.page-menu {
+    /* these are the properties of the below pagination
+  these specify the basic size and colour when hovering and also style */
+    display: inline-block;
+}
+
+.page-menu a {
+    border: 2px solid turquoise;
+}
+
+.page-menu a {
+    color:grey;
+    float: left;
+    padding: 15px 25px;
+    text-decoration: none;
+}
+
+.page-menu a {
+    margin: 0 5px;
+    /* this adds the spaces between buttons */
+}
+
+.page-menu a.active {
+    background-color:deepskyblue;
+    color:aquamarine;
+}
+
+.page-menu a:hover:not(.active) {
+    background-color: #e0f2f2;
+}

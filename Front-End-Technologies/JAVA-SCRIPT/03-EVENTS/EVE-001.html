@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+
+    <h2>Displaying Current Date and Time</h2>
+
+    <p>
+        In this example, I am using an event listener to display the current
+        date and time when the button is clicked.
+    </p>
+
+    <button id="timeButton">Show Current Time</button>
+
+    <p id="output"></p>
+
+    <script>
+        // Selecting the button and adding a click event
+        document.getElementById("timeButton").addEventListener("click", showTime);
+
+        // Function to display current date and time
+        function showTime() {
+            let currentTime = new Date().toLocaleString();
+            document.getElementById("output").innerHTML =
+                "Current Date & Time: " + currentTime;
+        }
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+
+    <p>
+        In this example, I am learning how <b>"use strict"</b> works in JavaScript
+        and how it prevents the use of undeclared variables.
+    </p>
+
+    <script>
+        // This works because it is in normal (non-strict) mode
+        valueA = 10;
+        console.log("Value A (without strict mode):", valueA);
+
+        testStrictMode();
+
+        function testStrictMode() {
+            "use strict";
+
+            // This will cause an error because the variable is not declared
+            valueB = 25;
+
+            console.log("Value B:", valueB);
+        }
+    </script>
+
+</body>
+
+</html>

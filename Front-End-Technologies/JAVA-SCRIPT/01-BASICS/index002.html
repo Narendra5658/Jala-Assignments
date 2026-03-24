@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+
+    <h2>Sorting an Array in Descending Order</h2>
+
+    <p>
+        In this example, I am learning how to sort an array of city names.
+        First, I sort them in alphabetical order, and then I reverse the order
+        to get a descending list.
+    </p>
+
+    <p id="original"></p>
+    <p id="result"></p>
+
+    <script>
+        // Creating an array of city names
+        const cityList = [
+            "Tokyo",
+            "Paris",
+            "London",
+            "New York",
+            "Berlin",
+            "Mumbai",
+            "Sydney"
+        ];
+
+        // Displaying the original list
+        document.getElementById("original").innerHTML =
+            "Original List: " + cityList.join(", ");
+
+        // Sorting cities in alphabetical order (A-Z)
+        cityList.sort();
+
+        // Reversing the order to make it descending (Z-A)
+        cityList.reverse();
+
+        // Displaying the final sorted list
+        document.getElementById("result").innerHTML =
+            "Descending Order: " + cityList.join(", ");
+    </script>
+
+</body>
+
+</html>

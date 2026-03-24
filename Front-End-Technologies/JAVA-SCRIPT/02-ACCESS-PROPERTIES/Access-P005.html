@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+
+    <h2>Using Prototype to Add Common Properties</h2>
+
+    <p>
+        In this example, I am learning how to use <b>prototypes</b> in JavaScript
+        to add a common property that will be shared by all objects.
+    </p>
+
+    <p id="output"></p>
+
+    <script>
+        // Creating a constructor function for Employee
+        function Employee(firstName, lastName, age, department) {
+            this.firstName = firstName;
+            this.lastName = lastName;
+            this.age = age;
+            this.department = department;
+        }
+
+        // Adding a common property using prototype
+        Employee.prototype.company = "Global Tech Solutions";
+
+        // Creating an object (instance)
+        const employee1 = new Employee("Arjun", "Sharma", 25, "Engineering");
+
+        // Displaying the result
+        document.getElementById("output").innerHTML =
+            employee1.firstName + " works at " + employee1.company;
+    </script>
+
+</body>
+
+</html>

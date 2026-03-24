@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+
+    <h1>Understanding 'this' Keyword and Hiding Elements</h1>
+
+    <p id="message"></p>
+
+    <button onclick="hideMessage()" id="btn">
+        Click to Hide Name
+    </button>
+
+    <script>
+        // Creating an object to store employee details
+        const employeeDetails = {
+            firstName: "Amit",
+            lastName: "Sharma",
+            empId: 1024,
+
+            // Using 'this' to access object properties
+            getFullName: function () {
+                return this.firstName + " " + this.lastName;
+            }
+        };
+
+        // Displaying the employee name when page loads
+        document.getElementById("message").innerHTML =
+            "Employee Name: " + employeeDetails.getFullName();
+
+        // Function to hide the displayed message
+        function hideMessage() {
+            document.getElementById("message").style.display = "none";
+        }
+    </script>
+
+</body>
+
+</html>

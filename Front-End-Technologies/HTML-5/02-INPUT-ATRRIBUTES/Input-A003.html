@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Validation Practice</title>
+</head>
+
+<body>
+
+    <h1>Practicing Input Restrictions in Forms</h1>
+
+    <p>
+        In this page, I am learning how to use different input restrictions like
+        disabled, readonly, required, min, max, maxlength, and size.
+    </p>
+
+    <form>
+
+        <h3>Location Details</h3>
+
+        <label for="city">City:</label><br />
+        <input type="text" id="city" name="city" value="Chicago" disabled /><br /><br />
+
+        <label for="state">State:</label><br />
+        <input type="text" id="state" name="state" value="IL" />
+
+        <br><br>
+
+        <h3>Date Selection</h3>
+
+        <label for="pastDate">Enter a date before 1990:</label><br />
+        <input type="date" id="pastDate" name="pastDate" max="1990-12-30" />
+
+        <br><br>
+
+        <label for="futureDate">Enter a future date:</label><br />
+        <input type="date" id="futureDate" name="futureDate" min="2025-01-02" />
+
+        <br><br>
+
+        <h3>Booking Details</h3>
+
+        <label for="tickets">Number of Tickets (1 to 10):</label><br />
+        <input type="number" id="tickets" name="tickets" min="1" max="10" />
+
+        <br><br>
+
+        <h3>Address Information</h3>
+
+        <label for="street">Street Address:</label><br />
+        <input type="text" id="street" name="street" size="50" />
+
+        <br><br>
+
+        <label for="zipcode">Zip Code:</label><br />
+        <input type="text" id="zipcode" name="zipcode" maxlength="5" size="5" />
+
+        <br><br>
+
+        <h3>User Details</h3>
+
+        <label for="userId">User ID:</label><br />
+        <input type="text" id="userId" name="userId" value="User998" readonly />
+
+        <br><br>
+
+        <label for="nickname">Nickname:</label><br />
+        <input type="text" id="nickname" name="nickname" value="Speedy" />
+
+        <br><br>
+
+        <h3>Contact Information</h3>
+
+        <label for="email">Email Address:</label><br />
+        <input type="email" id="email" name="email" required placeholder="Enter your email" />
+
+        <br><br>
+
+        <h3>Work Details</h3>
+
+        <label for="company">Company Name:</label><br />
+        <input type="text" id="company" name="company" size="50" />
+
+        <br><br>
+
+        <label for="deptCode">Department Code:</label><br />
+        <input type="text" id="deptCode" name="deptCode" size="4" />
+
+        <br><br>
+
+        <h3>Vehicle Information</h3>
+
+        <label for="carMake">Car Make:</label><br />
+        <input type="text" id="carMake" name="carMake" value="Toyota" />
+
+        <br><br>
+
+        <label for="carModel">Car Model:</label><br />
+        <input type="text" id="carModel" name="carModel" value="Camry" />
+
+        <br><br>
+
+        <input type="submit" value="Submit Form" />
+        <input type="reset" value="Reset Form" />
+
+    </form>
+
+</body>
+
+</html>

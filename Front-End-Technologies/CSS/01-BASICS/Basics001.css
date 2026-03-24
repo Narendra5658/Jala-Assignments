@@ -1,0 +1,10 @@
+body {
+    background-color:aquamarine;
+    /* this sets the background color to green */
+}
+
+h1 {
+    color:brown;
+    /* this changes the heading text color to dark red */
+    margin-left: 20px;
+}

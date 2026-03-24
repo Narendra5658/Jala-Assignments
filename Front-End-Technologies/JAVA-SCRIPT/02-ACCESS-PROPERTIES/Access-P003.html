@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Simple Click Counter</title>
+</head>
+
+<body>
+
+    <h2>Click Counter Example</h2>
+
+    <p>
+        In this example, I am creating a simple button that counts how many times it is clicked.
+    </p>
+
+    <button id="clickButton">Click Me!</button>
+
+    <p>
+        Total Clicks: <span id="clickCount">0</span>
+    </p>
+
+    <script>
+        // Initial count value
+        let count = 0;
+
+        // Getting button and display elements
+        const button = document.getElementById("clickButton");
+        const display = document.getElementById("clickCount");
+
+        // Adding click event
+        button.onclick = function () {
+            count++; // increase count
+            display.innerHTML = count; // update display
+        };
+    </script>
+
+</body>
+
+</html>

@@ -1,0 +1,19 @@
+ul.list-one {
+    list-style-type: disc;
+    /* changing list style format */
+}
+
+ul.list-two {
+    list-style-type:square;
+    /* changing list style format */
+}
+
+ol.list-three {
+    list-style-type: decimal;
+    /* changing list style format */
+}
+
+ol.list-four {
+    list-style-type:lower-roman;
+    /* changing list style format */
+}

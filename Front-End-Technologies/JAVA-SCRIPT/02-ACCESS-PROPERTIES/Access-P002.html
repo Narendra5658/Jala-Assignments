@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<body>
+
+    <h2>Understanding call() and apply() in JavaScript</h2>
+
+    <p id="output"></p>
+
+    <script>
+        // Creating an object with a method that uses 'this'
+        const personHelper = {
+            getDetails: function (city, pincode) {
+                return this.firstName + " " + this.lastName +
+                    " lives in " + city + " (" + pincode + ")";
+            }
+        };
+
+        // Another object (data source)
+        const userData = {
+            firstName: "Karan",
+            lastName: "Singh"
+        };
+
+        /*
+        Difference:
+        call()  → arguments passed one by one
+        apply() → arguments passed as an array
+        */
+
+        // Using apply() method
+        let resultApply = personHelper.getDetails.apply(
+            userData,
+            ["Delhi", "110001"]
+        );
+
+        // Using call() method
+        let resultCall = personHelper.getDetails.call(
+            userData,
+            "Delhi",
+            "110001"
+        );
+
+        // Displaying both results
+        document.getElementById("output").innerHTML =
+            "Using apply(): " + resultApply + "<br><br>" +
+            "Using call(): " + resultCall;
+    </script>
+
+</body>
+
+</html>

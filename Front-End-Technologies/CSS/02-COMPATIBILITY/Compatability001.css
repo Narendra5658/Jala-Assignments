@@ -1,0 +1,20 @@
+table {
+    border-collapse: collapse;
+    border: 3px solid black;
+}
+
+th,td {
+    border: 3px solid black;
+}
+
+table.t1 {
+    table-layout: fixed;
+    /* specifying table layout as fixed */
+    width: 150px;
+}
+
+table.t2 {
+    table-layout: auto;
+    /* specifying table layout as auto */
+    width: 150%;
+}

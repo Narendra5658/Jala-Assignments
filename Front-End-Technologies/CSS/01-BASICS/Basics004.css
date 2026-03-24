@@ -1,0 +1,7 @@
+div {
+    height: 350px;
+    /* height set in pixels */
+    width: 60%;
+    /* width set in percentage */
+    background-color:greenyellow;
+}
